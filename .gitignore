@@ -1,0 +1,8 @@
+# Archivo: .gitignore
+
+# Ignorar el directorio del entorno virtual
+venv/
+
+# Otros archivos comunes a ignorar en proyectos Python
+_pycache_/
+*.pyc
